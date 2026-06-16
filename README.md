@@ -1,4 +1,6 @@
 # VPF02
+##  ATENÇÃO!
+Quando executar o programa, abra em full screen.
 ## Explicação do Código
 Primeiro, defini a estrutura que utilizarei, com o objetivo de facilitar e diminuir o tamanho do código:
 ```c
